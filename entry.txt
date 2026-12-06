@@ -1,0 +1,1 @@
+Please don't delete this line, it's the only line in auth.py that actually works — everything else in the file is the bug.
